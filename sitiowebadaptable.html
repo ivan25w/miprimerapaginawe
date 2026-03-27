@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <!-- ETIQUETA PRIMORDIAL para adaptabilidad móvil -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>apple - Responsivo</title>
+    <link rel="stylesheet" href="reglas.css">
+</head>
+<body>
+    <header class="header">
+        <h1>apple</h1>
+    </header>
+
+    <nav class="navbar">
+        <ul class="menu">
+            <li><a href="inicio.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main class="contenedor-principal">
+        <section class="contenido">
+            <h2>Bienvenido a este sitio</h2>
+            <p>Productos de la mas alta calidad.</p>
+            <!-- Elementos multimedia (ejemplo de 2 imágenes) -->
+            <img src=img/manzana.jpg alt="Producto 1" class="img-fluida">
+            <img src=img/apple.jpg alt="Producto 2" class="img-fluida">
+        </section>
+
+        <aside class="lateral">
+            <h3>Noticias</h3>
+            <p>Nuevos lanzamientos disponibles este año.</p>
+        </aside>
+    </main>
+
+    <footer class="pie">
+        <p>&copy; 2026 ventas</p>
+    </footer>
+</body>
+</html>
+                
+    <style>
+</head>
+<body>
+/* ===== reglas.css ===== */
+
+
+/* ===== ESTILOS GENERALES (BASE MÓVIL) ===== */
+* { 
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+}
+
+body { 
+    font-family: Arial, sans-serif; 
+    background-color: #f4f4f4; 
+}
+
+/* Encabezado y pie */
+.header, .pie { 
+    background-color: #333; 
+    color: white; 
+    text-align: center; 
+    padding: 20px; 
+}
+
+/* Barra de navegación */
+.navbar { 
+    background-color: #800020; 
+}
+.menu { 
+    list-style: none; 
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: center; 
+}
+.menu li a { 
+    color: white; 
+    text-decoration: none; 
+    padding: 15px; 
+    display: block; 
+}
+.menu li a:hover {
+    background-color: #a04040;
+    transition: 0.3s;
+}
+
+/* Contenedor principal FLEXIBLE */
+.contenedor-principal {
+    display: flex;
+    flex-wrap: wrap; /* EN MÓVIL: SE APILAN */
+    padding: 10px;
+}
+
+.contenido { 
+    flex: 1 1 100%; /* OCUPA 100% EN MÓVIL */
+    padding: 10px; 
+    background: white; 
+}
+
+.lateral { 
+    flex: 1 1 100%; /* OCUPA 100% EN MÓVIL */
+    padding: 10px; 
+    background: #ddd; 
+}
+
+/* Imágenes fluidas (nunca se desbordan) */
+.img-fluida { 
+    max-width: 100%; 
+    height: auto; 
+    border-radius: 8px; 
+    margin: 10px 0;
+}
+
+/* ===== MEDIA QUERY PARA TABLETS Y ESCRITORIO (pantallas > 700px) ===== */
+@media (min-width: 700px) {
+    .contenedor-principal {
+        flex-wrap: nowrap; /* ESCRITORIO: UNO AL LADO DEL OTRO */
+    }
+    
+    .contenido {
+        flex: 3; /* Ocupa 3/4 del espacio */
+        margin-right: 10px;
+    }
+    
+    .lateral {
+        flex: 1; /* Ocupa 1/4 del espacio */
+    }
+}
+
+/* Ajustes adicionales para pantallas muy grandes */
+@media (min-width: 1200px) {
+    .contenedor-principal {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+</body>
+</html>
